@@ -1,0 +1,5 @@
+    Hinst Name       Module Name                                                                                                                       Inst Count           Total Area
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cache                                                                                                                                                       67588           420453.000
+  u_l1d              l1d_top_ADDR_WIDTH16_DATA_WIDTH64_CACHE_BYTES1024_NUM_WAYS4_LINE_BYTES64_MSHR_ENTRIES4_MSHR_SUB_SLOTS2_WB_ENTRIES4_LSU_TAG_WIDTH3      27408           166786.560
+  u_l2_u_data_array  l2_data_array_ADDR_WIDTH16_DATA_WIDTH64_CACHE_BYTES2048_NUM_WAYS8_LINE_BYTES64                                                         28327           189453.600
